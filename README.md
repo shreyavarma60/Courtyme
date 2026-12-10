@@ -2,7 +2,7 @@
 
 Courtyme is a fast, lightweight morning dashboard built for practicing advocates in Mumbai and across Maharashtra. Instead of opening a dozen judicial portals manually every morning, advocates can pin their daily forums and launch all their cause lists in a single tap.
 
-🔗 **Live Website:** [https://courtyme.in](https://courtyme.in) 
+🔗 **Live Website:** [https://courtyme.com](https://courtyme.com) 
 
 ---
 
@@ -18,8 +18,18 @@ Courtyme is a fast, lightweight morning dashboard built for practicing advocates
 
 ## Tech Stack
 
-Frontend: Semantic HTML5, Responsive CSS3 (CSS Grid, Custom Properties, Safe-Area Insets), Vanilla JavaScript (ES5/ES6)
-  Storage: Browser `localStorage` (client-side persistence, zero backend dependencies)
-  Hosting: GitHub Pages
+- **Frontend:** Semantic HTML5, Responsive CSS3 (CSS Grid, Custom Properties, Safe-Area Insets), Vanilla JavaScript (ES5/ES6)
+- **Storage:** Browser `localStorage` (client-side persistence, zero backend dependencies)
+- **Hosting & Infrastructure:** GitHub Pages, Custom Domain DNS (`A` & `CNAME`), Enforced HTTPS/TLS
+- **SEO & Discovery:** `sitemap.xml` & Google Search Console Indexing
 
-Disclaimer- This tool provides direct links to official government and judicial portals for convenience. Courtyme is an independent utility and is not affiliated with or operated by any court or government authority.
+  ## Credits
+
+- **Founder & Initial Build:** Sheetal Varma
+- **Tech, Deployment & Maintenance:** Shreya Varma
+
+---
+
+**Disclaimer:** This tool provides direct links to official government and judicial portals for convenience. Courtyme is an independent utility and is not affiliated with or operated by any court or government authority.
+
+
