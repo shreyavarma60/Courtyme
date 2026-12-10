@@ -62,9 +62,9 @@ label.ed{display:block;width:100%;font-size:13px;color:var(--muted)}
 details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:14px}
 summary{cursor:pointer;font-weight:700}
 #contact{background:linear-gradient(160deg,var(--navy),#1d3f84);color:#fff;padding:64px 0}
-#contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+#contact .wrap{display:block;text-align:center;max-width:640px}
 #contact h2{margin-top:0}#contact p{opacity:.88}
-.cl{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.cl{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:20px}
 .cl a{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:13px 16px;font-weight:600}
 .cl a:hover{background:rgba(255,255,255,.2)}
 #cf{display:grid;gap:12px}
@@ -134,11 +134,11 @@ footer{background:linear-gradient(90deg,#0a1730,#2a1458)}
 <div class="stats"><div class="stat"><b>60+</b><span>Courts, tribunals and portals</span></div><div class="stat"><b>1 tap</b><span>Open all pinned cause lists</span></div><div class="stat"><b>Private</b><span>Saved only on your device</span></div></div></div></header>
 <div class="mq" aria-hidden="true"><div class="mt"><span>⚖️ Bombay High Court</span><span>🏛️ City Civil Court</span><span>📜 NCLT</span><span>💼 DRT</span><span>🏠 MahaRERA</span><span>🧾 ITAT</span><span>🛡️ Consumer Commissions</span><span>🌿 NGT</span><span>⚖️ Bombay High Court</span><span>🏛️ City Civil Court</span><span>📜 NCLT</span><span>💼 DRT</span><span>🏠 MahaRERA</span><span>🧾 ITAT</span><span>🛡️ Consumer Commissions</span><span>🌿 NGT</span></div></div>
 <main>
-<div class="wrap"><div class="feat"><div><i>📌</i><h3>Pin your bench</h3><p>Star the forums you visit daily.</p></div><div><i>🔎</i><h3>Instant search</h3><p>Find DRT, NCLT, Display Board and more.</p></div><div><i>💾</i><h3>Back up &amp; share</h3><p>Move your setup to any device or colleague.</p></div></div></div>
+<div class="wrap"><div class="feat"><div><i>📌</i><h3>Pin your bench</h3><p>Star the forums you visit daily.</p></div><div><i>🔎</i><h3>Instant search</h3><p>Find DRT, NCLT, Display Board and more.</p></div><div><i>💾</i><h3>Open all at once</h3><p>One tap opens every pinned cause list.</p></div></div></div>
 <div class="wrap" id="tool">
 <h2>Find your courts</h2>
 <div class="note">Pin the courts you visit daily to build “My daily bench”, then open all their cause lists in one tap. Buttons open the official portal, where you choose your court or district.</div>
-<div class="row"><input id="q" type="search" placeholder="Search a court or task, e.g. DRT or Display Board" aria-label="Search" style="flex:1;min-width:220px"><button id="edt" class="ghost" hidden>Edit links</button></div>
+<div class="row"><input id="q" type="search" placeholder="Search a court or task, e.g. DRT or Display Board" aria-label="Search" style="flex:1;min-width:220px"></div>
 <div class="chips" id="chips"></div>
 <section id="bench" hidden>
 <h2>My daily bench</h2>
@@ -147,32 +147,12 @@ footer{background:linear-gradient(90deg,#0a1730,#2a1458)}
 <h2>All courts</h2>
 </section>
 <div class="grid" id="grid"></div>
-<div id="own" hidden>
-<details>
-<summary>Add my own court or link</summary>
-<div style="margin-top:10px">
-<input id="an" type="text" placeholder="Name, e.g. DRT-II chamber link" aria-label="Name">
-<p class="hint" style="margin:10px 0 4px">One link per line as Label | address, e.g. Cause List | https://…</p>
-<textarea id="al" aria-label="Links"></textarea>
-<div class="row" style="margin-top:10px"><button id="aa">Add</button><span id="am" class="hint" style="margin:0"></span></div>
-</div>
-</details>
-<details>
-<summary>Back up or share my setup</summary>
-<div style="margin-top:10px">
-<p class="hint">Copy the code below to keep your pins and links safe, or send it to a colleague. They paste it and click Load.</p>
-<textarea id="bk" aria-label="Backup code"></textarea>
-<div class="row" style="margin-top:10px"><button id="exp" class="ghost">Show my code</button><button id="imp">Load code</button><span id="bm" class="hint" style="margin:0"></span></div>
-</div>
-</details>
-<p class="hint" style="margin-top:14px">Owner mode is on for this device. <button id="ownoff" class="ghost">Turn it off</button></p>
-</div>
-<div class="hint" style="margin-top:22px">Links go to official government and judicial portals. This page is not run by any court. Your pins and links are saved only on this device.<p><button id="ownin" class="ghost" style="font-size:13px;padding:4px 10px">Owner login</button> <span id="oinbox" hidden><input id="opw" type="password" placeholder="Passcode" aria-label="Owner passcode" style="width:170px;display:inline-block"> <button id="ogo" class="ghost">Enter</button> <span id="oerr"></span></span></p></div>
+<div class="hint" style="margin-top:22px">Links go to official government and judicial portals. This page is not run by any court. Your pins are saved only on this device.</div>
 </div>
 </main>
-<section id="contact"><div class="wrap"><div><h2>Get in touch</h2><p>Questions, a missing court, or a feature idea? Send a message or connect on LinkedIn.</p><div class="cl"><a href="mailto:youremail@example.com">✉️ youremail@example.com</a><a href="https://www.linkedin.com/in/adv-sheetal-varma-a3a492311" target="_blank" rel="noopener">💼 Sheetal Varma on LinkedIn</a></div></div>
-<form id="cf"><input id="cn" type="text" placeholder="Your name" aria-label="Your name" required><input id="ce" type="email" placeholder="Your email" aria-label="Your email" required><textarea id="cm" placeholder="Your message" aria-label="Message" required></textarea><button type="submit">Send message</button><span id="cs" class="hint" style="color:#fff"></span></form></div></section>
-<footer><div class="wrap">© 2026 Courtyme · Idea &amp; designed by <a href="https://www.linkedin.com/in/adv-sheetal-varma-a3a492311" target="_blank" rel="noopener">Sheetal Varma</a> · <a href="#top">Back to top</a></div></footer>
+<section id="contact"><div class="wrap"><div><h2>Get in touch</h2><p>Questions, a missing court, or a feature idea? Connect with Sheetal Varma on LinkedIn.</p><div class="cl"><a href="https://www.linkedin.com/in/adv-sheetal-varma-a3a492311" target="_blank" rel="noopener">💼 Sheetal Varma on LinkedIn</a></div></div>
+</div></section>
+<footer><div class="wrap">© 2026 Courtyme · Founder: <a href="https://www.linkedin.com/in/adv-sheetal-varma-a3a492311" target="_blank" rel="noopener">Sheetal Varma</a> · Tech by Shreya Varma · <a href="#top">Back to top</a></div></footer>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
@@ -249,36 +229,14 @@ document.body.addEventListener('change',function(e){var t=e.target;
   if(v&&!/^https?:\/\//i.test(v)){t.value='';t.placeholder='Address must start with https://';return}
   if(v)S.over[key]=v;else delete S.over[key];save()}});
 $('q').oninput=function(){q=this.value;render()};
-$('edt').onclick=function(){edit=!edit;this.textContent=edit?'Done editing':'Edit links';render()};
 $('openall').onclick=function(){var seen={},n=0,blocked=false;
  all().forEach(function(f){if(!pinned(f))return;
   var L=acts(f,false);var a=L.filter(function(a){return a[0]==='Cause List'})[0]||L[0];if(!a)return;var u=safe(a[1]);
   if(u==='#'||seen[u])return;seen[u]=1;n++;
   var w=window.open(u,'_blank');if(w){try{w.opener=null}catch(x){}}else blocked=true});
  $('msg').textContent=!n?'Pin at least one court first.':blocked?'Your browser blocked some tabs. Allow pop-ups for this page, then tap again.':'Opened '+n+' tab'+(n>1?'s':'')+'.'};
-$('aa').onclick=function(){var name=$('an').value.trim(),acts=[];
- $('al').value.split('\n').forEach(function(l){l=l.trim();if(!l)return;var p=l.split('|');var u=(p.length>1?p[1]:p[0]).trim(),k=(p.length>1?p[0].trim():'Open');
-  if(/^https?:\/\//i.test(u))acts.push([k||'Open',u])});
- if(!name||!acts.length){$('am').textContent='Add a name and at least one link starting with https://';return}
- S.custom.push({id:'c'+Date.now(),n:name,l:'',c:'My forums',a:acts,custom:true});save();
- $('an').value='';$('al').value='';$('am').textContent='Added. Find it under My forums.';render()};
-$('exp').onclick=function(){$('bk').value=JSON.stringify(S);$('bm').textContent='Copy this code and keep it somewhere safe.'};
-$('imp').onclick=function(){try{var d=JSON.parse($('bk').value);var n={pins:[],over:{},custom:[]};
- (d.pins||[]).forEach(function(p){if(typeof p==='string')n.pins.push(p)});
- Object.keys(d.over||{}).forEach(function(k){if(typeof d.over[k]==='string'&&/^https?:\/\//i.test(d.over[k]))n.over[k]=d.over[k]});
- (d.custom||[]).forEach(function(c){if(c&&typeof c.n==='string'&&Array.isArray(c.a)){var a=c.a.filter(function(x){return Array.isArray(x)&&typeof x[0]==='string'&&/^https?:\/\//i.test(x[1])});
-  if(a.length)n.custom.push({id:String(c.id||'c'+Math.random()),n:c.n,l:'',c:'My forums',a:a,custom:true})}});
- S=n;save();render();$('bm').textContent='Loaded.'}catch(e){$('bm').textContent='That code could not be read. Check you pasted all of it.'}};
-var OWN=false;
-function chk(){try{if(location.hash==='#owner')localStorage.setItem('cd_owner','1');OWN=localStorage.getItem('cd_owner')==='1'}catch(e){OWN=OWN||location.hash==='#owner'}
- $('edt').hidden=!OWN;$('own').hidden=!OWN;$('ownin').hidden=OWN;if(OWN)$('oinbox').hidden=true;if(!OWN&&edit){edit=false;render()}}
-window.addEventListener('hashchange',chk);chk();
-$('ownin').onclick=function(){$('oinbox').hidden=false;$('opw').focus()};
-$('ogo').onclick=function(){if($('opw').value==='courtdesk-owner'){try{localStorage.setItem('cd_owner','1')}catch(e){}OWN=true;chk()}else $('oerr').textContent='Wrong passcode'};
-$('ownoff').onclick=function(){try{localStorage.removeItem('cd_owner')}catch(e){}location.hash='';location.reload()};
 render();
 (function(){var t=document.querySelectorAll('.feat div,#contact .wrap>*,#tool>h2');t.forEach(function(e){e.classList.add('rv')});if(!('IntersectionObserver' in window)){t.forEach(function(e){e.classList.add('in')});return}var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})},{threshold:.15});t.forEach(function(e){o.observe(e)})})();
-$('cf').onsubmit=function(e){e.preventDefault();var b='From: '+$('cn').value+' ('+$('ce').value+')\n\n'+$('cm').value;location.href='mailto:youremail@example.com?subject='+encodeURIComponent('Courtyme enquiry')+'&body='+encodeURIComponent(b);$('cs').textContent='Opening your email app…'};
 })();
 </script>
 </body>
