@@ -16,12 +16,12 @@ Courtyme is a fast, lightweight morning dashboard built for practicing advocates
 - **Responsive & Dark-Mode Ready:** Designed for quick mobile access in court corridors as well as desktop use, with automatic light and dark theme support.
 
 
-## Tech Stack
-
-- **Frontend:** Semantic HTML5, Responsive CSS3 (CSS Grid, Custom Properties, Safe-Area Insets), Vanilla JavaScript (ES5/ES6)
-- **Storage:** Browser `localStorage` (client-side persistence, zero backend dependencies)
-- **Hosting & Infrastructure:** GitHub Pages, Custom Domain DNS (`A` & `CNAME`), Enforced HTTPS/TLS
-- **SEO & Discovery:** `sitemap.xml` & Google Search Console Indexing
+## Tech Stack 
+- **Frontend:** Semantic HTML5, responsive CSS3 (CSS Grid, custom properties, dark mode support), and vanilla ES5/ES6 JavaScript
+- **Privacy-First Storage:** Client-side `localStorage` persistence for daily bench pins and custom portal overrides (zero backend database or user login required)
+- **SEO & Entity Graph:** JSON-LD structured data (`schema.org` WebSite & Person graph), canonical domain routing, `robots.txt`, XML sitemap, and Google Search Console indexing
+- **Analytics:** Google Analytics 4 (`gtag.js`) integration for real-time traffic and engagement monitoring
+- **Hosting & DNS:** GitHub Pages with custom domain (`courtyme.com`) and HTTPS enforcement
 
   ## Credits
 
